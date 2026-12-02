@@ -1,0 +1,31 @@
+[project]
+name = "llm-issue-analyzer"
+version = "0.1.0"
+description = "LLM-powered REST API for GitHub issue classification and summarization"
+authors = [
+    { name = "Martin Geitner" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "requests",
+    "pydantic"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
