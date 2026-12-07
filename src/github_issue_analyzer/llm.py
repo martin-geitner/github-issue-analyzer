@@ -3,7 +3,7 @@ import os
 
 import requests
 
-from app.schemas import IssueCategory, IssueResponse, Priority
+from github_issue_analyzer.schemas import IssueCategory, IssueResponse, Priority
 
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 

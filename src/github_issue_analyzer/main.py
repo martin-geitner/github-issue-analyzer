@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 
-from app.llm import analyze_issue
-from app.schemas import IssueRequest, IssueResponse
+from github_issue_analyzer.llm import analyze_issue
+from github_issue_analyzer.schemas import IssueRequest, IssueResponse
 
 app = FastAPI()
 

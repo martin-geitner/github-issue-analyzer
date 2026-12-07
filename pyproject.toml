@@ -1,5 +1,5 @@
 [project]
-name = "llm-issue-analyzer"
+name = "github_issue_analyzer"
 version = "0.1.0"
 description = "LLM-powered REST API for GitHub issue classification and summarization"
 authors = [
@@ -7,6 +7,7 @@ authors = [
 ]
 readme = "README.md"
 requires-python = ">=3.10"
+license = "MIT"
 
 dependencies = [
     "fastapi",
@@ -15,7 +16,7 @@ dependencies = [
     "pydantic"
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
     "pytest",
     "httpx"
@@ -23,7 +24,7 @@ dev = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = ["src"]
 addopts = "-v"
 
 [build-system]
